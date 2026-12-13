@@ -1,0 +1,21 @@
+# Данные и прогнозы
+/data/
+/submissions/
+/submission*.csv
+/submission*.csv.gz
+/submission*.txt
+
+# Python и Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+catboost_info/
+
+# Локальные настройки
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
